@@ -1,376 +1,569 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta http-equiv="cache-control" content="no-cache" />
+
+  <!-- SEO -->
   <meta name="author" content="Cael Santana" />
-  <meta name="description" content="Sempre trabalhando para aprimorar minhas habilidades, entregando meu melhor, crítico com o que é esperado e cauteloso se o caminho a ser seguido é o mais correto." />
-
-  <title>Cael Santana</title>
-
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="description"
+    content="Sou Product Designer, com experiência em UX Discovery, UX Research e UI Design. Atuo na criação e evolução de produtos digitais, conectando as necessidades dos usuários aos objetivos do negócio, transformando problemas complexos em soluções simples, intuitivas e eficientes.">
+  <meta name="keywords"
+    content="Product, Product Design, UX Discovery, UI Research, UX/UI, Front-end, Desenvolvimento WEB, Design System">
 
   <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
 
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="img/favicon.png" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style-custom.css" />
+
   <!-- JS -->
-  <script defer src="js/main.js"></script>
+  <script defer src="../js/script.js"></script>
+
+  <title>Cael Santana</title>
+
 </head>
 
 <body>
 
-  <!-- <header class="header-group bg-dark-medium">
-    <nav class="container mx-auto">
-      <input type="checkbox" id="check">
-      <div class="logo">
-        <a href="#"><img src="img/logotipo-cael-santana.png" class="w-55" alt=""></a>
+  <!-- HEADER -->
+  <header class="w-full h-15 lg:h-20 bg-white fixed z-11 shadow-md">
+    <nav class="max-w-5xl h-15 lg:h-20 flex justify-between items-center px-5 mx-auto">
+      <input width="24" height="19" type="checkbox" id="check">
+      <div class="flex items-center">
+        <a href="#">
+          <img width="54" height="60" class="logo-header" src="./img/logo-caelsantana-color.svg" alt="logo Cael Santana"
+            loading="lazy" />
+        </a>
       </div>
-      <ul id="menu">
-        <li><a href="#aboutme" onclick="slideOut()">Sobre mim</a></li>
-        <li><a href="#service" onclick="slideOut()">Serviços</a></li>
-        <li><a href="#experience" onclick="slideOut()">Experiência</a></li>
-        <li><a href="#client" onclick="slideOut()">Clientes</a></li>
-        <li><a href="#contact" onclick="slideOut()">Contato</a></li>
+      <ul id="menu" class="flex flex-col lg:flex-row gap-5 justify-center items-center">
+        <li><a href="#home" onclick="slideOut()">
+            <p class="text-base inter-bold text-primary-200">Home</p>
+          </a></li>
+        <li><a href="#sobre-mim" onclick="slideOut()">
+            <p class="text-base text-primary-500">Sobre mim</p>
+          </a></li>
+        <li><a href="#cases" onclick="slideOut()">
+            <p class="text-base text-primary-500">Cases</p>
+          </a></li>
+        <li><a href="#servicos" onclick="slideOut()">
+            <p class="text-base text-primary-500">Serviços</p>
+          </a></li>
+        <li><a href="#contato" onclick="slideOut()">
+            <p class="text-base text-primary-500">Contato</p>
+          </a></li>
+        <li>
+          <a href="https://linkedin.com/in/caelsantana/" target="_blank">
+            <img width="32" height="32" class="shrink-0 mt-1" src="./img/logo-linkedin.svg" alt="" loading="lazy">
+          </a>
+        </li>
+        <li class="lg:hidden">
+          <a href="https://wa.me//5511995949151?text=Olá!%20Gostaria%20de%20informações%20sobre..." target="_blank">
+            <button class="bg-white border border-primary-500">
+              <p class="inter-semibold text-primary-500">Contatar-me</p>
+            </button>
+          </a>
+        </li>
       </ul>
-      <div class="center">
-        <label for="btn" class="mudar-tema mb-0">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
-        <input id="btn" type="button" />
-      </div>
       <label for="check" class="checkbtn">
-        <img src="img/menu.png" alt="menu">
+        <img src="img/menu-burguer.svg" alt="menu">
       </label>
     </nav>
-  </header> -->
+  </header>
 
-  <!-- HOME -->
-  <section class="relative bg-black px-5 pb-25">
-    
-    <div class="max-w-1280 flex justify-between items-center pt-12 sm:mb-12 mx-auto">
-      <div class="flex items-center gap-5">
-        <div>
-          <img src="./img/logo-cael-santana.svg" class="" alt="">
+  <main>
+    <!-- HOME -->
+    <section id="home" class="w-full flex banner">
+      <div class="logo-col flex flex-col justify-center items-center">
+        <hr class="bg-primary-100 m-0" style="flex: 1;" />
+        <div class="max-w-fit flex justify-center items-center bg-primary-500 rotate-90 px-5">
+          <p class="text-sm text-white">HOME</p>
         </div>
-        <div> <!-- Voltar depois quando tiver o menu class="hidden sm:block" -->
-          <h2 class="text-3xl sm:text-4xl orbitron-regular text-white">Cael Santana</h2>
-          <p class="text-white">DESENVOLVEDOR FRONT END - UI DESIGNER</p>
+        <hr class="bg-primary-100 m-0" style="flex: 1;" />
+      </div>
+
+      <div class="max-w-xl flex flex-col py-20 lg:py-25 pr-5 mx-auto">
+        <div>
+          <p class="text-xl text-white pt-15" data-anime="bottom" data-time="fast">Olá, me chamo</p>
+          <p class="text-3xl lg:text-6xl inter-bold text-white mb-5" data-anime="bottom" data-time="medium">CAEL SANTANA
+          </p>
+          <p class="text-base lg:text-2xl inter-bold text-white mb-15" data-anime="bottom" data-time="slow01">Product
+            Design | Front-end Sênior</p>
+          <p class="text-base lg:text-xl text-white mb-15" data-anime="bottom" data-time="slow02">Nos últimos 12 anos,
+            trabalhando com UI designer e <br class="hidden lg:flex" /> desenvolvimento web resolvendo impeditivos de
+            telas,<br class="hidden lg:flex" /> criando fluxos, regras e desenvolvendo sistemas e sites.</p>
+          <div class="mb-12" data-anime="bottom" data-time="slow03">
+            <a href="https://wa.me//5511995949151?text=Olá!%20Gostaria%20de%20informações%20sobre..." target="_blank">
+              <button class="bg-white">
+                <p class="inter-semibold text-primary-500">Contatar-me</p>
+              </button>
+            </a>
+          </div>
+        </div>
+
+        <div class="relative flex justify-center items-center" data-anime="center" data-time="slow05">
+          <img class="rotating" src="./img/thumb-11-years.svg" alt="" loading="lazy">
+          <p class="absolute text-2xl inter-bold text-white text-center">+ 12<br /> Anos</p>
         </div>
       </div>
-      <!-- <img width="48" height="24" src="img/menu.svg" loading="lazy" alt="Trello"> -->
-    </div>
+    </section>
 
-    <div class="container flex justify-center gap-12 mx-auto">
-      
-      <div class="flex flex-col flex-reverse sm:flex-row items-center">
-        <div>
-          <h2 class="text-4xl afacad-bold text-white mb-8">Designer de Sites e<br /> Interfaces de Usuário</h2>
-          <div class="sm:max-w-400">
-            <p class="text-xl afacad-regular text-white mb-8">Nos últimos 11 anos, trabalhando com UI designer e dev web
-              resolvendo impeditivos de telas, criando fluxos, regras e 
-              desenvolvendo sistemas e sites.
-              Ver projetos ou Sobre mim
-            </p>
+    <!-- SOBRE MIM -->
+    <section id="sobre-mim" class="w-full flex mx-auto">
+      <div class="logo-col flex flex-col justify-center items-center">
+        <hr class="bg-primary-100 m-0" style="flex: 1;" />
+        <div class="max-w-fit flex justify-center items-center bg-white rotate-90 px-5">
+          <p class="text-sm text-primary-500">SOBRE MIM</p>
+        </div>
+        <hr class="bg-primary-100 m-0" style="flex: 1;" />
+      </div>
+
+      <div class="max-w-xl flex flex-col py-15 lg:py-25 pr-5 mx-auto">
+        <div class="flex flex-col lg:flex-row gap-12 mx-auto mb-15">
+          <div class="max-w-400 flex lg:block shrink-0 mx-auto" data-anime="center" data-time="slow03">
+            <img width="400" height="auto" class="max-w-400 border-8 border-gray-100 rounded-full"
+              src="./img/cael-santana.webp" alt="">
           </div>
-          <div class="flex gap-8 relative z-10 mb-12">
-            <!-- <a href="" target="_blank" class="shrink-0">
-              <div class="logo-item button border border-white cursor-pointer">
-                <p class="text-2xl afacad-bold text-white">Baixar CV</p>
+          <div>
+            <p class="text-lg lg:text-2xl inter-bold text-primary-500 mb-12" data-anime="bottom" data-time="fast">Sou
+              Product Designer, com experiência em UX Discovery, UX Research e UI Design. Atuo na criação e evolução de
+              produtos digitais, conectando as necessidades dos usuários aos objetivos do negócio, transformando
+              problemas complexos em soluções simples, intuitivas e eficientes.</p>
+
+            <p class="text-primary-500" data-anime="bottom" data-time="fast">Profissional de Tecnologia da Informação
+              com mais de 12 anos de experiência em desenvolvimento web, design de interfaces e evolução de produtos
+              digitais.
+              Graduado em Análise e Desenvolvimento de Sistemas, com pós-graduação em Desenvolvimento Web.<br /><br />
+
+              Experiência sólida em desenvolvimento Front-end, construção de interfaces responsivas, criação de landing
+              pages e hotsites de alta performance, além de atuação em projetos de UX/UI, prototipação, experiência do
+              usuário e desenvolvimento de soluções digitais.<br /><br />
+
+              Vivência em plataformas de RH e recrutamento, desenvolvimento de produtos digitais, integração com APIs e
+              colaboração com equipes multidisciplinares utilizando metodologias ágeis.<br /><br />
+
+              Perfil criativo, analítico e colaborativo, com foco em qualidade técnica, usabilidade e resultados de
+              negócio.</p>
+          </div>
+        </div>
+
+        <div class="max-w-md flex flex-col lg:flex-row justify-between gap-12 mx-auto">
+          <div class="w-full">
+            <div class="w-25 h-25 flex justify-center items-center gap-2 bg-gray-100 rounded-full mx-auto">
+              <div class="flex">
+                <p class="text-4xl lg:text-5xl inter-bold text-primary-500">+</p>
+                <p class="text-4xl lg:text-5xl inter-bold text-primary-500 counter" data-target="12">0</p>
               </div>
-            </a> -->
-            <a href="https://wa.me//5511995949151?text=Olá!%20Gostaria%20de%20informações%20sobre..." target="_blank" class="shrink-0">
-              <div class="logo-item button bg-white cursor-pointer">
-                <p class="text-2xl afacad-bold text-dark">Contatar-me</p>
+              <p class="text-primary-500">Anos</p>
+            </div>
+          </div>
+          <div class="w-full">
+            <div class="w-25 h-25 flex justify-center items-center gap-2 bg-gray-100 rounded-full mx-auto">
+              <p class="text-4xl lg:text-5xl inter-bold text-primary-500 counter" data-target="15">0</p>
+              <p class="text-primary-500">Projetos</p>
+            </div>
+          </div>
+          <div class="w-full">
+            <div class="w-25 h-25 flex justify-center items-center gap-2 bg-gray-100 rounded-full mx-auto">
+              <div class="flex">
+                <p class="text-4xl lg:text-5xl inter-bold text-primary-500">+</p>
+                <p class="text-4xl lg:text-5xl inter-bold text-primary-500 counter" data-target="72">0</p>
+              </div>
+              <p class="text-primary-500">Sites profissionais</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPETÊNCIAS & FRAMEWORKS -->
+    <section class="w-full flex bg-gray-100 mx-auto">
+      <div class="logo-col flex flex-col justify-center items-center">
+        <hr class="bg-primary-100 m-0" style="flex: 1;" />
+        <div class="max-w-fit flex justify-center items-center bg-gray-100 rotate-90 px-5">
+          <p class="text-sm text-primary-500">SOFT SKILLS & HARD SKILLS</p>
+        </div>
+        <hr class="bg-primary-100 m-0" style="flex: 1;" />
+      </div>
+
+      <div class="max-w-xl flex flex-col py-20 lg:py-25 pr-5 mx-auto">
+        <div class="w-full mb-15">
+          <div class="mb-8">
+            <p class="text-xl lg:text-3xl text-primary-500" data-anime="bottom" data-time="fast">COMPETÊNCIAS &
+              HABILIDADES</p>
+            <p class="text-sm text-primary-500" data-anime="bottom" data-time="medium">Habilidades interpessoais que
+              permitem trabalhar efetivamente em equipe, liderar projetos e entregar resultados que fazem diferença.</p>
+          </div>
+          <div class="flex gap-3 lg:gap-4 flex-wrap">
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="right" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Liderança colaborativa</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="right" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Comunicação</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="right" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Resolução de problemas</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="right" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Trabalho em equipe</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="right" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Pensamento crítico</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="right" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Visão de produto</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="right" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Foco na experiência do usuário</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="right" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Gestão de projetos</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-full">
+          <div class="mb-8">
+            <p class="text-xl lg:text-3xl text-ptimary-500 text-end" data-anime="bottom" data-time="fast">FERRAMENTAS &
+              FRAMEWORKS</p>
+            <p class="text-sm text-primary-500 text-end" data-anime="bottom" data-time="medium">Competências técnicas
+              desenvolvidas através de anos de prática e estudo contínuo, essenciais para criar produtos digitais de
+              alta qualidade.</p>
+          </div>
+          <div class="flex gap-3 lg:gap-4 flex-wrap justify-end">
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Jira</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Slack</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">VS Code</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">HTML</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">CSS</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Tailwind</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">JS</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">NPM</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">MYSQL</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">VUE</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">React</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Angular</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Node JS</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">GIT</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">AWS</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">Figma</p>
+            </div>
+            <div
+              class="h-8 lg:h-12 flex justify-center items-center bg-white border-2 border-primary-200 rounded-8 px-5"
+              data-anime="left" data-time="medium">
+              <p class="text-sm lg:text-lg inter-medium text-primary-500">PSP</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRABALHOS DESENVOLVIDOS -->
+    <section id="cases" class="w-full flex mx-auto">
+      <div class="logo-col flex flex-col justify-center items-center">
+        <hr class="bg-primary-100 m-0" style="flex: 1;" />
+        <div class="max-w-fit flex justify-center items-center bg-white rotate-90 px-5">
+          <p class="text-sm text-primary-500">TRABALHOS DESENVOLVIDOS</p>
+        </div>
+        <hr class="bg-primary-100 m-0" style="flex: 1;" />
+      </div>
+
+      <div class="max-w-xl flex flex-col py-20 lg:py-25 pr-5 mx-auto">
+        <div class="mb-15">
+          <p class="text-2xl text-primary-500 mb-5" data-anime="left" data-time="fast">TRABALHOS RECENTES</p>
+          <div class="flex flex-col lg:flex-row justify-between gap-5">
+            <div class="max-w-400 border-2 border-gray-100 rounded-6 mx-auto" data-anime="center" data-time="fast">
+              <div>
+                <img width="400" height="auto" class="max-w-400 rounded-tr-6 rounded-tl-6" src="img/job-lp-pepsico.webp"
+                  alt="Notebook com tela de login Car" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <p class="mb-5">Tive a oportunidade de fazer parte do desenvolvimento da landing page do Programa
+                  PepsiCo 2027, em parceria com a MCS Business Solutions e Cia de Talentos.</p>
+                <a href="https://pepsico2027.ciadetalentos.com.br/" target="_blank">
+                  <button class="bg-primary-200 border border-white ml-auto">
+                    <p class="text-sm inter-semibold text-white">Saiba mais</p>
+                  </button>
+                </a>
+              </div>
+            </div>
+            <div class="max-w-400 border-2 border-gray-100 rounded-6 mx-auto" data-anime="center" data-time="medium">
+              <div>
+                <img width="400" height="auto" class="max-w-400 rounded-tr-6 rounded-tl-6"
+                  src="img/job-lp-unilever.webp" alt="Notebook com tela de login Car" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <p class="mb-5">Ao longo desta parceria atuando dentro da MCS Business Solutions fui responsável por
+                  todas as entregas de landing page como o Programa de Trainee Executivo.</p>
+                <a href="https://traineeunileverexecutivo.com.br/" target="_blank">
+                  <button class="bg-primary-200 border border-white ml-auto">
+                    <p class="text-sm inter-semibold text-white">Saiba mais</p>
+                  </button>
+                </a>
+              </div>
+            </div>
+            <div class="max-w-400 border-2 border-gray-100 rounded-6 mx-auto" data-anime="center" data-time="slow01">
+              <img width="400" height="auto" class="max-w-400 rounded-tr-6 rounded-tl-6" src="img/job-lp-safra.webp"
+                alt="Notebook com tela de login Car" loading="lazy" />
+              <div class="p-5">
+                <p class="mb-5">Esses foram os últimos trabalhos entregues, mas ao longo da jornada foram mais de 80
+                  landing pages, algumas com a nossa proposta de layout.</p>
+                <a href="https://ciadetalentos.com.br/traineesafra2027/" target="_blank">
+                  <button class="bg-primary-200 border border-white ml-auto">
+                    <p class="text-sm inter-semibold text-white">Saiba mais</p>
+                  </button>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="text-3xl text-primary-500 mb-5" data-anime="left" data-time="fast">CASES</p>
+          <div class="flex mx-auto mb-15" data-anime="bottom" data-time="fast">
+            <a href="cases/acelera-car.html" target="_blank" data-project-cursor="Ver projeto">
+              <div>
+                <img width="1280" height="auto" class="max-w-xl flex border-2 border-gray-100 rounded-6"
+                  src="img/case-acelera-car.webp" alt="Site Acelera Car" loading="lazy" />
               </div>
             </a>
           </div>
-
-          <div class="relative flex justify-center items-center">
-            <img src="./img/thumb-11-years.svg" loading="lazy" class="md:hidden rotating" alt="">
-            <p class="md:hidden absolute text-2xl afacad-bold text-white text-center">+ 11<br/> Anos</p>
-          </div>
-
-
-
-        </div>
-        <div class="relative">
-          <img width="700" height="auto" src="./img/cael-santana-01.webp" loading="lazy" class="profile" alt="">
-          <div class="absolute bottom-0 left-40 flex justify-center items-center">
-            <img src="./img/thumb-11-years.svg" loading="lazy" class="hidden md:block rotating" alt="">
-            <p class="hidden md:block absolute text-2xl afacad-bold text-white text-center">+ 11<br/> Anos</p>
+          <div
+            class="w-fit h-12 flex justify-center items-center bg-white border-2 border-primary-500 rounded-8 px-5 mx-auto"
+            data-anime="center" data-time="fast">
+            <p class="inter-semibold text-primary-500 text-center">Em breve novos cases...</p>
           </div>
         </div>
       </div>
-    </div>
-    <img src="./img/logo-cael-santana-big.webp" loading="lazy" class="big-logo absolute -top-120 lg:left-0" alt="">
-  </section>
+    </section>
 
-  <!-- SOBRE MIM -->
-  <section class="bg-dark-light px-5 py-25" id="aboutme">
-    <div class="sm:max-w-600 lg:max-w-1024 xl:max-w-1280 lg:h-660 xl:h-480 flex flex-col lg:flex-row border border-grey-100 rounded-3xl bg-white mx-auto">
-      <div class="shrink-0">
-        <img width="440" height="auto" src="./img/cael-santana-02.webp" class="lg:hidden xl:block w-full rounded-tl-3xl rounded-tr-3xl lg:rounded-bl-3xl lg:rounded-tr-0" alt="">
-        <img width="440" height="auto" src="./img/cael-santana-03.webp" class="hidden lg:block xl:hidden w-full rounded-tl-3xl rounded-tr-3xl lg:rounded-bl-3xl lg:rounded-tr-0" alt="">
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="w-full flex mx-auto">
+      <div class="logo-col flex flex-col justify-center items-center">
+        <hr class="bg-primary-100 m-0" style="flex: 1;" />
+        <div class="max-w-fit flex justify-center items-center bg-white rotate-90 px-5">
+          <p class="text-sm text-primary-500">ÁREAS DE ATUAÇÃO</p>
+        </div>
+        <hr class="bg-primary-100 m-0" style="flex: 1;" />
       </div>
-      <div class="flex flex-col gap-12 p-12">
-        <div class="flex items-center gap-5 mx-auto">
-          <div>
-            <img src="./img/logo-cael-santana.svg" class="" alt="">
+      <div class="max-w-xl flex flex-col py-20 lg:py-25 pr-5 mx-auto">
+        <p class="text-3xl mb-12" data-anime="left" data-time="fast">SERVIÇOS</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-6 items-start gap-12">
+          <div class="flex flex-row lg:flex-col justify-center items-center gap-5 mx-auto" data-anime="left"
+            data-time="fast">
+            <img width="100" height="100" class="md:hidden shrink-0" src="./img/icon-ux-research.png" alt=""
+              loading="lazy">
+            <div>
+              <img width="100" height="100" class="hidden md:flex shrink-0 mx-auto mb-2"
+                src="./img/icon-ux-research.png" alt="" loading="lazy">
+              <p class="text-xl inter-bold text-primary-500 lg:text-center mb-2">UX Research</p>
+              <p class="text-sm inter-regular text-primary-500">Pesquisa com usuários, análise comportamental, testes de
+                usabilidade e validação de hipóteses para criar produtos</p>
+            </div>
           </div>
-          <div>
-            <h3 class="text-2xl md:text-3xl orbitron-regular text-black">Cael Santana</h3>
-            <p class="text-black">DESENVOLVEDOR FRONT END - UI DESIGNER</p>
+          <div class="flex flex-row lg:flex-col justify-center items-center gap-5 mx-auto" data-anime="left"
+            data-time="medium">
+            <img width="100" height="100" class="md:hidden shrink-0" src="./img/icon-ui-design.png" alt=""
+              loading="lazy">
+            <div>
+              <img width="100" height="100" class="hidden md:flex shrink-0 mx-auto mb-2" src="./img/icon-ui-design.png"
+                alt="" loading="lazy">
+              <p class="text-xl inter-bold text-primary-500 lg:text-center mb-2">UI Design</p>
+              <p class="text-sm inter-regular text-primary-500">Criação de interfaces visuais e consistentes, com foco
+                em hierarquia visual, microinterações.</p>
+            </div>
+          </div>
+          <div class="flex flex-row lg:flex-col justify-center items-center gap-5 mx-auto" data-anime="left"
+            data-time="slow01">
+            <img width="100" height="100" class="md:hidden shrink-0" src="./img/icon-product-design.png" alt=""
+              loading="lazy">
+            <div>
+              <img width="100" height="100" class="hidden md:flex shrink-0 mx-auto mb-2"
+                src="./img/icon-product-design.png" alt="" loading="lazy">
+              <p class="text-xl inter-bold text-primary-500 lg:text-center mb-2">Product Design</p>
+              <p class="text-sm inter-regular text-primary-500">Criação de produto end-to-end, da concepção ao
+                lançamento, alinhando objetivos de negócio com necessidades dos usuários.</p>
+            </div>
+          </div>
+          <div class="flex flex-row lg:flex-col justify-center items-center gap-5 mx-auto" data-anime="left"
+            data-time="slow02">
+            <img width="100" height="100" class="md:hidden shrink-0" src="./img/icon-web-design.png" alt=""
+              loading="lazy">
+            <div>
+              <img width="100" height="100" class="hidden md:flex shrink-0 mx-auto mb-2" src="./img/icon-web-design.png"
+                alt="" loading="lazy">
+              <p class="text-xl inter-bold text-primary-500 lg:text-center mb-2">Web Design</p>
+              <p class="text-sm inter-regular text-primary-500">Design responsivo para web, experiência do usuário em
+                diferentes dispositivos.</p>
+            </div>
+          </div>
+          <div class="flex flex-row lg:flex-col justify-center items-center gap-5 mx-auto" data-anime="left"
+            data-time="slow03">
+            <img width="100" height="100" class="md:hidden shrink-0" src="./img/icon-design-system.png" alt=""
+              loading="lazy">
+            <div>
+              <img width="100" height="100" class="hidden md:flex shrink-0 mx-auto mb-2"
+                src="./img/icon-design-system.png" alt="" loading="lazy">
+              <p class="text-xl inter-bold text-primary-500 lg:text-center mb-2">Design System</p>
+              <p class="text-sm inter-regular text-primary-500">Criação e manutenção de sistemas de design escaláveis,
+                bibliotecas de componentes e guidelines para garantir consistência.</p>
+            </div>
+          </div>
+          <div class="flex flex-row lg:flex-col justify-center items-center gap-5 mx-auto" data-anime="left"
+            data-time="slow04">
+            <img width="100" height="100" class="md:hidden shrink-0" src="./img/icon-front-end.png" alt=""
+              loading="lazy">
+            <div>
+              <img width="100" height="100" class="hidden md:flex shrink-0 mx-auto mb-2" src="./img/icon-front-end.png"
+                alt="" loading="lazy">
+              <p class="text-xl inter-bold text-primary-500 lg:text-center mb-2">Front-end</p>
+              <p class="text-sm inter-regular text-primary-500">Desenvolvimento de interfaces de usuário modernas e
+                responsivas, utilizando tecnologias web atuais.</p>
+            </div>
           </div>
         </div>
-        <p class="text-xl">Graduado em Análise e Desenvolvimento de Sistemas em 2014, atuo há mais de 10 anos em tecnologia. 
-          Especialista em desenvolvimento front-end com HTML, CSS e JavaScript, com foco em interfaces responsivas e hotsites de alto impacto. Em 2019, liderei projetos de UX/UI, criando
-          fluxos e telas que otimizaram a experiência do usuário, além de gerenciar equipes para entregas ágeis. Desde 2021, venho aprimorando minhas habilidades em programação full stack, e em dezembro de 2024 concluí a pós-graduação em Desenvolvimento Web Full Stack pela PUC Minas, dominando tecnologias como Node.js, React e bancos de dados relacionais. Tenho experiência com metodologias ágeis e busco entregar soluções escaláveis e centradas no usuário.</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- TECNOLOGIAS -->
-  <section class="tags-container">
-    <div class="tags-wrapper items-center justify-between gap-5">
-      <div class="tag text-slack bg-slack">
-        <img width="24" height="24" src="img/slack.svg" loading="lazy" alt="Slack">
-        Slack
-      </div>
-      <div class="tag text-trello bg-trello">
-        <img width="24" height="24" src="img/trello.svg" loading="lazy" alt="Trello">
-        Trello
-      </div>
-      <div class="tag text-vs-code bg-vs-code">
-        <img width="24" height="24" src="img/vscode.svg" loading="lazy" alt="VS Code">
-        VS Code
-      </div>
-      <div class="tag text-html bg-html">
-        <img width="24" height="24" src="img/html5.svg" loading="lazy" alt="HTML">
-        HTML
-      </div>
-      <div class="tag text-css bg-css">
-        <img width="24" height="24" src="img/css3.svg" loading="lazy" alt="CSS">
-        CSS
-      </div>
-      <div class="tag text-tailwind bg-tailwind">
-        <img width="24" height="24" src="img/tailwindcss.svg" loading="lazy" alt="Tailwind">
-        Tailwind
-      </div>
-      <div class="tag text-js bg-js">
-        <img width="24" height="24" src="img/javascript.svg" loading="lazy" alt="Java Script">
-        JS
-      </div>
-      <div class="tag text-npm bg-npm">
-        <img width="24" height="24" src="img/npm.svg" loading="lazy" alt="NPM">
-        NPM
-      </div>
-      <div class="tag text-mysql bg-mysql">
-        <img width="24" height="24" src="img/mysql.svg" loading="lazy" alt="MYSQL">
-        MYSQL
-      </div>
-      <div class="tag text-vue bg-vue">
-        <img width="24" height="24" src="img/vuejs.svg" loading="lazy" alt="VUE">
-        VUE
-      </div>
-      <div class="tag text-react bg-react">
-        <img width="24" height="24" src="img/react.svg" loading="lazy" alt="React">
-        React
-      </div>
-      <div class="tag text-nodejs bg-nodejs">
-        <img width="24" height="24" src="img/nodejs.svg" loading="lazy" alt="Node JS">
-        Node JS
-      </div>
-      <div class="tag text-git bg-github">
-        <img width="24" height="24" src="img/github.svg" loading="lazy" alt="Github">
-        GIT
-      </div>
-      <div class="tag text-aws bg-aws">
-        <img width="24" height="24" src="img/aws.svg" loading="lazy" alt="AWS">
-        AWS
-      </div>
-      <div class="tag text-figma bg-figma">
-        <img width="24" height="24" src="img/figma.svg" loading="lazy" alt="Figma">
-        FIGMA
-      </div>
-      <div class="tag text-psp bg-psp">
-        <img width="24" height="24" src="img/photoshop.svg" loading="lazy" alt="Photoshop">
-        PSP
-      </div>
-      
-      <div class="tag text-slack bg-slack">
-        <img width="24" height="24" src="img/slack.svg" loading="lazy" alt="Slack">
-        Slack
-      </div>
-      <div class="tag text-trello bg-trello">
-        <img width="24" height="24" src="img/trello.svg" loading="lazy" alt="Trello">
-        Trello
-      </div>
-      <div class="tag text-vs-code bg-vs-code">
-        <img width="24" height="24" src="img/vscode.svg" loading="lazy" alt="VS Code">
-        VS Code
-      </div>
-      <div class="tag text-html bg-html">
-        <img width="24" height="24" src="img/html5.svg" loading="lazy" alt="HTML">
-        HTML
-      </div>
-      <div class="tag text-css bg-css">
-        <img width="24" height="24" src="img/css3.svg" loading="lazy" alt="CSS">
-        CSS
-      </div>
-      <div class="tag text-tailwind bg-tailwind">
-        <img width="24" height="24" src="img/tailwindcss.svg" loading="lazy" alt="Tailwind">
-        Tailwind
-      </div>
-      <div class="tag text-js bg-js">
-        <img width="24" height="24" src="img/javascript.svg" loading="lazy" alt="Java Script">
-        JS
-      </div>
-      <div class="tag text-npm bg-npm">
-        <img width="24" height="24" src="img/npm.svg" loading="lazy" alt="NPM">
-        NPM
-      </div>
-      <div class="tag text-mysql bg-mysql">
-        <img width="24" height="24" src="img/mysql.svg" loading="lazy" alt="MYSQL">
-        MYSQL
-      </div>
-      <div class="tag text-vue bg-vue">
-        <img width="24" height="24" src="img/vuejs.svg" loading="lazy" alt="VUE">
-        VUE
-      </div>
-      <div class="tag text-react bg-react">
-        <img width="24" height="24" src="img/react.svg" loading="lazy" alt="React">
-        React
-      </div>
-      <div class="tag text-nodejs bg-nodejs">
-        <img width="24" height="24" src="img/nodejs.svg" loading="lazy" alt="Node JS">
-        Node JS
-      </div>
-      <div class="tag text-git bg-github">
-        <img width="24" height="24" src="img/github.svg" loading="lazy" alt="Github">
-        GIT
-      </div>
-      <div class="tag text-aws bg-aws">
-        <img width="24" height="24" src="img/aws.svg" loading="lazy" alt="AWS">
-        AWS
-      </div>
-      <div class="tag text-figma bg-figma">
-        <img width="24" height="24" src="img/figma.svg" loading="lazy" alt="Figma">
-        FIGMA
-      </div>
-      <div class="tag text-psp bg-psp">
-        <img width="24" height="24" src="img/photoshop.svg" loading="lazy" alt="Photoshop">
-        PSP
-      </div>
-    </div>
-  </section>
-
-  <!-- CHAMADA -->
-  <section class="container py-25 mx-auto">
-    <div class="flex flex-col justify-center items-center bg-contact px-5">
-      <h2 class="md:hidden text-3xl md:text-4xl afacad-regular text-dark text-center mb-8">Como posso contribuir<br /> com seu projeto hoje?</h2>
-      <h2 class="hidden md:block text-3xl md:text-4xl afacad-regular text-dark text-center mb-8">Como posso contribuir com seu projeto hoje?</h2>
-      <a href="https://wa.me//5511995949151?text=Olá!%20Gostaria%20de%20informações%20sobre..." target="_blank">
-        <div class="logo-item button bg-blue cursor-pointer">
-          <p class="text-2xl afacad-bold text-white">Contatar-me</p>
+    <!-- CONTATO -->
+    <section id="contato" class="w-full flex mx-auto">
+      <div class="logo-col flex flex-col justify-center items-center">
+        <hr class="bg-primary-100 m-0" style="flex: 1;" />
+        <div class="max-w-fit flex justify-center items-center bg-white rotate-90 px-5">
+          <p class="text-sm text-primary-500">CONTATO</p>
         </div>
-      </a>
-    </div>
-  </section>
-  
-  <!-- CLIENTES -->
-  <section class="bg-grey-50 py-25 px-5 mx-auto mb-24">
-    <div class="max-w-1024 mx-auto">
-      <h2 class="text-3xl md:text-4xl afacad-regular text-dark mb-8">Clientes</h2>
-    </div>
-    <div class="max-w-1024 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 items-center mx-auto">
-      <div class="logo-item mx-auto cursor-pointer">
-        <img width="90" height="100" src="img/logo-mmm-odontologia-color.webp" loading="lazy" class="grayscale-img" alt="">
+        <hr class="bg-primary-100 m-0" style="flex: 1;" />
       </div>
-      <div class="logo-item mx-auto cursor-pointer">
-        <img width="140" height="71" src="img/logo-pao-queijo-tradicao-color.webp" loading="lazy" class="grayscale-img" alt="">
-      </div>
-      <div class="logo-item mx-auto cursor-pointer">
-        <img width="122" height="120" src="img/logo-radio_pontual-color.webp" loading="lazy" class="grayscale-img" alt="">
-      </div>
-      <div class="logo-item mx-auto cursor-pointer">
-        <img width="104" height="77" src="img/logo-re9-publicidade-color.webp" loading="lazy" class="grayscale-img" alt="">
-      </div>
-      <div class="logo-item mx-auto cursor-pointer">
-        <img width="120" height="120" src="img/logo-segundo-ato-teatro-escola-color.webp" loading="lazy" class="grayscale-img" alt="">
-      </div>
-      <div class="logo-item mx-auto cursor-pointer">
-        <img width="172" height="74" src="img/logo-sl_propaganda_mensagem-color.webp" loading="lazy" class="grayscale-img" alt="">
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTATO -->
-  <section class="w-fit flex flex-col md:flex-row justify-center gap-12 border border-grey-100 rounded-3xl p-12 px-5 mx-auto">
-    <div>
-      <h2 class="text-3xl md:text-4xl afacad-regular text-dark mb-8">Contate-me</h2>
-      <h3 class="text-2xl md:text-3xl afacad-bold text-dark mb-5">Informações de contato</h3>
-      <div class="flex gap-2 items-center mb-5">
-        <img width="32" height="32" src="img/map-pin.svg" loading="lazy" alt="ícone de localidade">
-        <p class="text-xl text-dark">Portal do Morumbi - São Paulo</p>
-      </div>
-      <div class="flex gap-2 items-center mb-5">
-        <img width="32" height="32" src="img/email.svg" loading="lazy" alt="Ícone de e-mail">
-        <p class="text-xl text-dark">ocaelsantana@gmail.com</p>
-      </div>
-      <div class="flex gap-2 items-center mb-5">
-        <img width="32" height="32" src="img/mobile.svg" loading="lazy" alt="Ícone de celular">
-        <p class="text-xl text-dark">(11) 99594-9151</p>
-      </div>
-      <a href="https://www.google.com/maps/place/Cael+Santana/@-23.6118397,-46.7433913,17z/data=!3m1!4b1!4m6!3m5!1s0x94ce5722246a9309:0x12e4433392f55035!8m2!3d-23.6118397!4d-46.7433913!16s%2Fg%2F11yr2ny4h4?hl=pt-BR&entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank">
-        <div>
-          <p class="text-xl text-dark">Abrir no Google Maps</p>
+      <div class="max-w-xl flex flex-col justify-center py-20 lg:py-25 mx-auto">
+        <div class="flex flex-col justify-center items-center bg-contact mb-15 lg:mb-25">
+          <h2 class="text-2xl lg:text-5xl inter-bold text-primary-500 text-center mb-8">Como posso<br
+              class="lg:hidden" /> contribuir<br class="lg:hidden" /> com seu projeto<br class="lg:hidden" /> hoje?</h2>
+          <a href="https://wa.me//5511995949151?text=Olá!%20Gostaria%20de%20informações%20sobre..." target="_blank">
+            <button class="bg-primary-500 border border-white">
+              <p class="inter-semibold text-white">Contatar-me</p>
+            </button>
+          </a>
         </div>
-      </a>
-    </div>
-    <div class="relative h-64 md:h-80">
-      <iframe 
-        class="w-full h-full rounded-lg shadow-lg"
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.9999999999995!2d-46.745580315228!3d-23.611839684587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5722246a9309%3A0x12e4433392f55035!2sCael%20Santana!5e0!3m2!1spt-BR!2sbr!4v1723456789012!5m2!1spt-BR!2sbr" 
-        width="100%" 
-        height="100%" 
-        style="border:0;" 
-        allowfullscreen="" 
-        loading="lazy" 
-        referrerpolicy="no-referrer-when-downgrade"
-        title="Localização do Cael Santana">
-      </iframe>
-    </div>
-  </section>
-
-  <!-- FECHAMENTO -->
-  <section class="py-25">
-    <div class="container mx-auto">
-      <div class="flex justify-center items-center gap-5 mb-12">
-        <div>
-          <img src="./img/logo-cael-santana.svg" class="" alt="">
-        </div>
-        <div>
-          <h2 class="text-3xl sm:text-4xl orbitron-regular text-black">Cael Santana</h2>
-          <p class="text-xs sm:text-base text-black">DESENVOLVEDOR FRONT END - UI DESIGNER</p>
+        <div class="flex flex-col justify-center items-center">
+          <div class="flex flex-col lg:flex-row justify-center items-center gap-3 lg:gap-5 mb-15 lg:mb-25">
+            <div>
+              <img width="76" height="80" class="" src="./img/logo-caelsantana-color.svg" alt="logo Cael Santana"
+                loading="lazy" />
+            </div>
+            <div>
+              <p class="text-3xl lg:text-5xl inter-bold text-primary-500">CAEL SANTANA</p>
+              <p class="text-xs lg:text-base inter-bold text-primary-500 ml-1">Front-end Sênior | UX/UI | Product Design
+              </p>
+            </div>
+          </div>
+          <p class="text-base inter-bold mb-2">Contato</p>
+          <p class="text-lg mb-5">cael.tecnologia@gmail.com</p>
+          <div class="flex gap-2 mb-12">
+            <div>
+              <a href="https://github.com/caelsantanaext/" target="_blank">
+                <img width="32" height="32" class="shrink-0" src="./img/logo-github.svg" alt="" loading="lazy">
+              </a>
+            </div>
+            <div>
+              <a href="https://linkedin.com/in/caelsantana/" target="_blank">
+                <img width="32" height="32" class="shrink-0" src="./img/logo-linkedin.svg" alt="" loading="lazy">
+              </a>
+            </div>
+          </div>
+          <p class="text-center lg:text-start">Estou a disposição para trabalhos,<br class="lg:hidden" /> freelas ou
+            parcerias.</p>
         </div>
       </div>
+    </section>
 
-      <div>
-        <p class="sm:text-xl afacad-bold text-center mb-5">Interessado em colaborar comigo?</p>
-        <p class="sm:text-xl afacad-regular text-center">Estou a disposição para trabalhos, freelas ou parcerias.</p>
-      </div>
-    </div>
-  </section>
-  
-  <!-- FOOTER -->
-  <footer class="">
-    <p class="text-sm sm:text-base text-white">Copyright © 2025 - Cael Santana - Todos os Direitos Reservados</p>
-  </footer>
-
-  <!-- CDN GSAP + ScrollTrigger -->
-  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
-  <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <footer class="w-full h-25 flex justify-center items-center bg-primary-500 py-5">
+      <p class="text-sm text-white">© 2026 Cael Santana - Todos os direitos reservados</p>
+    </footer>
+  </main>
 
 </body>
+
 </html>
